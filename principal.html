@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WebComercios | Páginas web para negocios</title>
+
+    <meta
+        name="description"
+        content="Creamos páginas web profesionales para comercios y negocios locales."
+    >
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #111827;
+            background: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .nav-container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 18px 25px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: #111827;
+        }
+
+        .logo span {
+            color: #2563eb;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #374151;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+
+            padding: 150px 25px 100px;
+
+            background:
+                radial-gradient(
+                    circle at 80% 20%,
+                    rgba(37, 99, 235, 0.12),
+                    transparent 30%
+                ),
+                linear-gradient(
+                    135deg,
+                    #ffffff 0%,
+                    #f8fafc 100%
+                );
+        }
+
+        .hero-container {
+            max-width: 1150px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+
+            gap: 80px;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+
+            background: #eff6ff;
+            color: #2563eb;
+
+            padding: 8px 14px;
+
+            border-radius: 50px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 6vw, 72px);
+
+            line-height: 1.05;
+
+            letter-spacing: -3px;
+
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #2563eb;
+        }
+
+        .hero p {
+            font-size: 20px;
+
+            color: #6b7280;
+
+            max-width: 650px;
+
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+        }
+
+        .button {
+            display: inline-block;
+
+            padding: 15px 25px;
+
+            border-radius: 9px;
+
+            text-decoration: none;
+
+            font-weight: 700;
+
+            transition: 0.2s;
+        }
+
+        .button-primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .button-primary:hover {
+            background: #1d4ed8;
+
+            transform: translateY(-2px);
+        }
+
+        .button-secondary {
+            border: 1px solid #d1d5db;
+
+            color: #111827;
+
+            background: white;
+        }
+
+        .button-secondary:hover {
+            border-color: #2563eb;
+
+            color: #2563eb;
+        }
+
+
+        /* =========================
+           BROWSER MOCKUP
+        ========================= */
+
+        .hero-card {
+            background: white;
+
+            border-radius: 20px;
+
+            padding: 35px;
+
+            box-shadow:
+                0 25px 70px rgba(0, 0, 0, 0.08);
+
+            border: 1px solid #eeeeee;
+        }
+
+        .browser {
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            border: 1px solid #e5e7eb;
+        }
+
+        .browser-top {
+            background: #f3f4f6;
+
+            padding: 12px;
+
+            display: flex;
+
+            gap: 6px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+
+            border-radius: 50%;
+
+            background: #d1d5db;
+        }
+
+        .browser-content {
+            padding: 35px 25px;
+        }
+
+        .fake-title {
+            height: 15px;
+
+            width: 75%;
+
+            background: #111827;
+
+            border-radius: 5px;
+
+            margin-bottom: 15px;
+        }
+
+        .fake-text {
+            height: 10px;
+
+            width: 90%;
+
+            background: #e5e7eb;
+
+            border-radius: 5px;
+
+            margin-bottom: 8px;
+        }
+
+        .fake-button {
+            height: 40px;
+
+            width: 130px;
+
+            background: #2563eb;
+
+            border-radius: 7px;
+
+            margin-top: 25px;
+        }
+
+
+        /* =========================
+           GENERAL SECTIONS
+        ========================= */
+
+        section {
+            padding: 100px 25px;
+        }
+
+        .container {
+            max-width: 1150px;
+
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+
+            max-width: 700px;
+
+            margin: 0 auto 60px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+
+            line-height: 1.1;
+
+            margin-bottom: 15px;
+        }
+
+        .section-title p {
+            color: #6b7280;
+
+            font-size: 18px;
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services {
+            background: #f8fafc;
+        }
+
+        .services-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+        .service {
+            background: white;
+
+            padding: 35px;
+
+            border-radius: 15px;
+
+            border: 1px solid #e5e7eb;
+        }
+
+        .icon {
+            width: 50px;
+            height: 50px;
+
+            border-radius: 12px;
+
+            background: #eff6ff;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            font-size: 23px;
+
+            margin-bottom: 20px;
+        }
+
+        .service h3 {
+            margin-bottom: 10px;
+
+            font-size: 21px;
+        }
+
+        .service p {
+            color: #6b7280;
+        }
+
+
+        /* =========================
+           PROCESS
+        ========================= */
+
+        .process-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 30px;
+        }
+
+        .process {
+            text-align: center;
+        }
+
+        .number {
+            width: 55px;
+            height: 55px;
+
+            background: #2563eb;
+
+            color: white;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            margin: 0 auto 20px;
+
+            font-size: 20px;
+
+            font-weight: bold;
+        }
+
+        .process h3 {
+            margin-bottom: 10px;
+        }
+
+        .process p {
+            color: #6b7280;
+        }
+
+
+        /* =========================
+           CONTACTO
+        ========================= */
+
+        .contact {
+            background: #f8fafc;
+        }
+
+        .contact-container {
+            max-width: 900px;
+
+            margin: auto;
+        }
+
+        .contact-box {
+            background: white;
+
+            border-radius: 20px;
+
+            padding: 45px;
+
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.06);
+
+            border: 1px solid #e5e7eb;
+        }
+
+        .contact-box h2 {
+            font-size: 40px;
+
+            margin-bottom: 10px;
+        }
+
+        .contact-box > p {
+            color: #6b7280;
+
+            margin-bottom: 35px;
+        }
+
+        .form-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 7px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            font-weight: 700;
+
+            font-size: 14px;
+        }
+
+        input,
+        textarea,
+        select {
+
+            width: 100%;
+
+            padding: 14px 15px;
+
+            border: 1px solid #d1d5db;
+
+            border-radius: 8px;
+
+            font-family: inherit;
+
+            font-size: 15px;
+
+            outline: none;
+
+            transition: 0.2s;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus {
+
+            border-color: #2563eb;
+
+            box-shadow:
+                0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        textarea {
+            min-height: 150px;
+
+            resize: vertical;
+        }
+
+        .submit-button {
+
+            margin-top: 25px;
+
+            width: 100%;
+
+            padding: 16px;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background: #2563eb;
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+        .submit-button:hover {
+            background: #1d4ed8;
+
+            transform: translateY(-1px);
+        }
+
+        #result {
+
+            margin-top: 20px;
+
+            text-align: center;
+
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            background: #111827;
+
+            color: white;
+        }
+
+        .cta-container {
+            max-width: 850px;
+
+            text-align: center;
+
+            margin: auto;
+        }
+
+        .cta h2 {
+            font-size: 45px;
+
+            line-height: 1.1;
+
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            color: #d1d5db;
+
+            font-size: 18px;
+
+            margin-bottom: 35px;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+
+            background: #0b1120;
+
+            color: #9ca3af;
+
+            padding: 30px 25px;
+
+            text-align: center;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 850px) {
+
+            .hero-container {
+
+                grid-template-columns: 1fr;
+
+                gap: 50px;
+            }
+
+            .hero-card {
+
+                max-width: 550px;
+
+                margin: auto;
+            }
+
+            .services-grid,
+            .process-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+
+                display: none;
+            }
+
+            .hero {
+
+                padding-top: 130px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .form-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full {
+
+                grid-column: auto;
+            }
+
+            .contact-box {
+
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 500px) {
+
+            .hero h1 {
+
+                letter-spacing: -2px;
+            }
+
+            .section-title h2,
+            .cta h2 {
+
+                font-size: 34px;
+            }
+
+            .button {
+
+                width: 100%;
+
+                text-align: center;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav>
+
+    <div class="nav-container">
+
+        <div class="logo">
+            Web<span>Comercios</span>
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="#servicios">
+                    Servicios
+                </a>
+            </li>
+
+            <li>
+                <a href="#proceso">
+                    Cómo funciona
+                </a>
+            </li>
+
+            <li>
+                <a href="#contacto">
+                    Contacto
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <div>
+
+            <span class="badge">
+                🌐 Desarrollo web para negocios
+            </span>
+
+            <h1>
+
+                Tu negocio merece
+
+                <span>
+                    una web que venda.
+                </span>
+
+            </h1>
+
+            <p>
+
+                Creo páginas web profesionales para comercios
+                y negocios locales que quieren conseguir más
+                clientes, recibir contactos y tener una presencia
+                digital profesional.
+
+            </p>
+
+            <div class="buttons">
+
+                <a
+                    href="#contacto"
+                    class="button button-primary"
+                >
+                    Quiero mi página web
+                </a>
+
+                <a
+                    href="#servicios"
+                    class="button button-secondary"
+                >
+                    Ver servicios
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOCKUP -->
+
+        <div class="hero-card">
+
+            <div class="browser">
+
+                <div class="browser-top">
+
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+
+                </div>
+
+                <div class="browser-content">
+
+                    <div class="fake-title"></div>
+
+                    <div class="fake-text"></div>
+                    <div class="fake-text"></div>
+                    <div class="fake-text"></div>
+
+                    <div class="fake-button"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SERVICIOS
+========================= -->
+
+<section
+    class="services"
+    id="servicios"
+>
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Todo lo que tu negocio
+                necesita online
+            </h2>
+
+            <p>
+
+                No se trata solamente de tener
+                una página bonita. Se trata de
+                conseguir que tus clientes puedan
+                encontrarte y contactar contigo.
+
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <div class="service">
+
+                <div class="icon">
+                    🌐
+                </div>
+
+                <h3>
+                    Páginas web profesionales
+                </h3>
+
+                <p>
+
+                    Diseños modernos, rápidos
+                    y adaptados a móviles,
+                    pensados específicamente
+                    para cada negocio.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="icon">
+                    💬
+                </div>
+
+                <h3>
+                    WhatsApp y contacto
+                </h3>
+
+                <p>
+
+                    Botones de WhatsApp,
+                    formularios y llamadas
+                    para que tus clientes
+                    puedan contactar fácilmente.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="icon">
+                    📍
+                </div>
+
+                <h3>
+                    Presencia local
+                </h3>
+
+                <p>
+
+                    Google Maps, horarios,
+                    ubicación e información
+                    para que tus clientes
+                    puedan encontrarte.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="icon">
+                    📱
+                </div>
+
+                <h3>
+                    Diseño responsive
+                </h3>
+
+                <p>
+
+                    Tu página funcionará
+                    correctamente desde
+                    teléfonos, tablets
+                    y ordenadores.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="icon">
+                    🚀
+                </div>
+
+                <h3>
+                    Velocidad y rendimiento
+                </h3>
+
+                <p>
+
+                    Páginas rápidas y optimizadas
+                    para ofrecer una buena
+                    experiencia al visitante.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="icon">
+                    🔧
+                </div>
+
+                <h3>
+                    Mantenimiento
+                </h3>
+
+                <p>
+
+                    Mantengo tu web actualizada
+                    y realizo modificaciones
+                    cuando las necesites.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROCESO
+========================= -->
+
+<section id="proceso">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Un proceso sencillo
+            </h2>
+
+            <p>
+
+                Me encargo de la parte técnica
+                para que tú puedas centrarte
+                en tu negocio.
+
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <div class="process">
+
+                <div class="number">
+                    1
+                </div>
+
+                <h3>
+                    Hablamos
+                </h3>
+
+                <p>
+
+                    Conozco tu negocio,
+                    tus necesidades y lo que
+                    quieres conseguir.
+
+                </p>
+
+            </div>
+
+
+            <div class="process">
+
+                <div class="number">
+                    2
+                </div>
+
+                <h3>
+                    Creo tu web
+                </h3>
+
+                <p>
+
+                    Diseño y desarrollo una
+                    página adaptada a tu negocio
+                    y a tus clientes.
+
+                </p>
+
+            </div>
+
+
+            <div class="process">
+
+                <div class="number">
+                    3
+                </div>
+
+                <h3>
+                    La ponemos online
+                </h3>
+
+                <p>
+
+                    Configuro dominio, hosting
+                    y herramientas de contacto.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACTO
+========================= -->
+
+<section
+    class="contact"
+    id="contacto"
+>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+
+            <h2>
+                Cuéntame tu proyecto
+            </h2>
+
+            <p>
+
+                Rellena el formulario y me pondré
+                en contacto contigo para hablar
+                sobre tu página web.
+
+            </p>
+
+
+            <!-- FORMULARIO -->
+
+            <form
+                action="https://api.web3forms.com/submit"
+                method="POST"
+                id="contact-form"
+            >
+
+                <!--
+                    IMPORTANTE:
+                    Cambia esto por tu Access Key
+                    de Web3Forms.
+                -->
+
+                <input
+                    type="hidden"
+                    name="access_key"
+                    value="d19999dc-21f1-40aa-a4c0-d3bb4bae8492"
+                >
+
+
+                <!-- ASUNTO DEL EMAIL -->
+
+                <input
+                    type="hidden"
+                    name="subject"
+                    value="Nuevo cliente desde WebComercios"
+                >
+
+
+                <!-- NOMBRE DE LA WEB -->
+
+                <input
+                    type="hidden"
+                    name="from_name"
+                    value="WebComercios"
+                >
+
+
+                <!-- PROTECCIÓN BÁSICA CONTRA BOTS -->
+
+                <input
+                    type="checkbox"
+                    name="botcheck"
+                    style="display:none;"
+                >
+
+
+                <div class="form-grid">
+
+
+                    <!-- NOMBRE -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Nombre
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Tu nombre"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="tu@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- NEGOCIO -->
+
+                    <div class="form-group">
+
+                        <label for="business">
+                            Nombre del negocio
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business"
+                            name="business"
+                            placeholder="Ej. Peluquería López"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- TELÉFONO -->
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Teléfono
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="600 000 000"
+                        >
+
+                    </div>
+
+
+                    <!-- SERVICIO -->
+
+                    <div class="form-group full">
+
+                        <label for="service">
+                            ¿Qué necesitas?
+                        </label>
+
+                        <select
+                            id="service"
+                            name="service"
+                            required
+                        >
+
+                            <option value="">
+                                Selecciona una opción
+                            </option>
+
+                            <option value="Página web">
+                                Página web
+                            </option>
+
+                            <option value="Rediseño de web">
+                                Rediseño de una web existente
+                            </option>
+
+                            <option value="Web + WhatsApp">
+                                Web + WhatsApp
+                            </option>
+
+                            <option value="Web + reservas">
+                                Web + sistema de reservas
+                            </option>
+
+                            <option value="Mantenimiento">
+                                Mantenimiento web
+                            </option>
+
+                            <option value="Otro">
+                                Otro
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- MENSAJE -->
+
+                    <div class="form-group full">
+
+                        <label for="message">
+                            Cuéntame un poco sobre tu proyecto
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Cuéntame qué tipo de negocio tienes, qué necesitas y cualquier otra información que consideres importante..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- BOTÓN -->
+
+                <button
+                    type="submit"
+                    class="submit-button"
+                >
+
+                    Enviar consulta
+
+                </button>
+
+
+                <!-- RESULTADO -->
+
+                <div id="result"></div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CTA
+========================= -->
+
+<section class="cta">
+
+    <div class="cta-container">
+
+        <h2>
+            ¿Hablamos de tu proyecto?
+        </h2>
+
+        <p>
+
+            Cuéntame qué tipo de negocio tienes
+            y qué necesitas. Te explicaré cómo
+            podemos crear una página web que
+            realmente te ayude a conseguir clientes.
+
+        </p>
+
+        <a
+            href="#contacto"
+            class="button button-primary"
+        >
+            Solicitar presupuesto
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+
+        © 2026 WebComercios
+        · Páginas web para negocios
+
+    </p>
+
+</footer>
+
+
+<!-- =========================
+     JAVASCRIPT DEL FORMULARIO
+========================= -->
+
+<script>
+
+    const form =
+        document.getElementById("contact-form");
+
+    const result =
+        document.getElementById("result");
+
+
+    form.addEventListener(
+        "submit",
+        async function(event) {
+
+            event.preventDefault();
+
+
+            result.style.color = "#6b7280";
+
+            result.textContent =
+                "Enviando consulta...";
+
+
+            const formData =
+                new FormData(form);
+
+
+            const object =
+                Object.fromEntries(formData);
+
+
+            const json =
+                JSON.stringify(object);
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        "https://api.web3forms.com/submit",
+                        {
+
+                            method: "POST",
+
+                            headers: {
+
+                                "Content-Type":
+                                    "application/json",
+
+                                "Accept":
+                                    "application/json"
+
+                            },
+
+                            body: json
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
+
+                if (data.success) {
+
+                    result.style.color =
+                        "#16a34a";
+
+                    result.textContent =
+                        "¡Mensaje enviado correctamente! Me pondré en contacto contigo lo antes posible.";
+
+                    form.reset();
+
+                } else {
+
+                    result.style.color =
+                        "#dc2626";
+
+                    result.textContent =
+                        "No se ha podido enviar el mensaje. Inténtalo de nuevo.";
+
+                }
+
+
+            } catch (error) {
+
+                console.error(error);
+
+                result.style.color =
+                    "#dc2626";
+
+                result.textContent =
+                    "Ha ocurrido un error. Inténtalo de nuevo.";
+
+            }
+
+        }
+    );
+
+</script>
+
+
+</body>
+
+</html>
